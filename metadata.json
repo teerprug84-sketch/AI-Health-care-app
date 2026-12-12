@@ -1,0 +1,6 @@
+{
+  "name": "AI Health Care",
+  "description": "Your Smart AI Health Partner — Dark-premium multi-role healthcare application featuring Customer, Doctor, and Admin panels, AI Health Chatbot, appointment booking, simulated UPI payments, and demo teleconsultations.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
